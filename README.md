@@ -145,10 +145,13 @@ Install dependencies:
 pip install -r requirements.txt
 
 🧪 Run the ML Pipeline
+```
 python -m src.feature_engineering
 python -m src.train_model
 python -m src.elasticity
 python -m src.optimizer
+```
+
 
 
 This will generate:
@@ -197,3 +200,4 @@ Machine Learning & Data Science Enthusiast
 GitHub: https://github.com/teja05-45
 
 LinkedIn: https://www.linkedin.com/in/teja-matta-602b3531a
+
